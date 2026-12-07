@@ -1,4 +1,4 @@
-Hi, I'm Arihant. BTech DSAI student at IIIT Naya Raipur. I build agents and retrieval systems.
+Hi, I'm Arihant. BTech DSAI student at IIIT Raipur. I build agents and retrieval systems.
 
 - [codey](https://github.com/arihntk/codey): multi-agent commit review CLI on LangGraph, on [PyPI](https://pypi.org/project/codey-review/)
 - [raggit](https://github.com/arihntk/raggit): hybrid-retrieval RAG with reranking and an eval framework
